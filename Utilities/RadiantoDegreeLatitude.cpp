@@ -2,13 +2,14 @@
 
 // ang - angle in radians
 
-// deg   - degree (0-29)
-// min   - minute (0-59)
-// sec   - second (0-59)
+// deg - degree (0-29)
+// min - minute (0-59)
+// sec - second (0-59)
 
 #include <math.h>
 
-void RadiantoDegreeLatitude (double ang, int& deg, int& min, double& sec)
+void RadiantoDegreeLatitude (double ang,
+			     int& deg, int& min, double& sec)
 {
   // Convert to angle in range -180 to 180
   ang = atan2 (sin(ang), cos(ang));

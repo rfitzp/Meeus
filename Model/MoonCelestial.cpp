@@ -2,7 +2,7 @@
 
 // JD    - Julian day number
 // nut   - nutation switch
-// prec   - precession switch
+// prec  - precession switch
 // alpha - right ascension (radian)
 // delta - declination (radian)
 // Delta - radial distance (km)

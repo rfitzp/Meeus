@@ -1,18 +1,18 @@
-// Convert Julian day number into date.
+// Convert Julian day number into date
 
-// Date is y/m/d.
+// Date is d/m/y
 
-// y is year number (years counted astronomically, so -584 is 585 BC).
-// m is month number (1-12).
-// d is day number (with decimal).
+// y is year number (years counted astronomically, so -584 is 585 BC)
+// m is month number (1-12)
+// d is day number (with decimal) (.0 is 12 hrs UT)
 
 // JD is Julian day number (with decimal).
 // Algorithm fails for negative Julian day number.
 
 void JuliantoDate (double JD, int& y, int& m, double& d)
 {
-  JD += 0.5;
-  int Z = int (JD);
+  JD      += 0.5;
+  int Z    = int (JD);
   double F = JD - double (Z);
 
   int A;

@@ -1,16 +1,17 @@
-// Transform celestial coordinates in radians to coordinates in hour/min/sec 
-// and deg/min/sec
+// Transform celestial coordinates in radians to coordinates in hour/min/sec and deg/min/sec
 
 // alpha - right ascension (radian)
 // delta - declination (radian)
-// RA    = RAhour;RAmin;RAsec
-// Dec   = Decdeg;Decmin;Decsec
+
+// RA  = RAhour;RAmin;RAsec
+// Dec = Decdeg;Decmin;Decsec
 
 #include <math.h>
 #include <stdio.h>
 
-void RadiantoCelestial (double alpha, double delta, int& RAhour, int& RAmin, 
-			double& RAsec, int& Decdeg, int& Decmin, double& Decsec)
+void RadiantoCelestial (double alpha, double delta,
+			int& RAhour,  int& RAmin,  double& RAsec,
+			int& Decdeg,  int& Decmin, double& Decsec)
 {
   // Convert right ascension
   alpha *= 180. / M_PI;

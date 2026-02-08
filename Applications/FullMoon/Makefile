@@ -15,7 +15,7 @@ OBJECT = FullMoon.o ../../Utilities/DatetoJulian.o ../../Utilities/JuliantoDate.
 $(EXECUTABLE): $(OBJECT)
 	       $(COMPILER) -o $(EXECUTABLE) $(OBJECT) $(LIBS)
 
-%.o:	%.cpp %.h
+%.o:	%.g++ %.h
 	$(COMPILER) $(CFLAGS) -o $*.o -c $(INCLUDE) $*.cpp
 
 # Cleanup

@@ -68,7 +68,7 @@ void MoonEcliptic (double JD, int nut, int prec, double& lambda, double& beta, d
     + 127. * sin (Lp - Mp) - 115. * sin (Lp + Mp);
 
   lambda = Lp + (M_PI/180.) * Sigmal / 1000000.;
-  beta   = (M_PI/180) * Sigmab / 1000000.;
+  beta   = (M_PI/180.) * Sigmab / 1000000.;
   Delta  = 385000.56 + Sigmar / 1000.;
 
   // Correct for nutation

@@ -1,14 +1,14 @@
-// Convert date into Julian day number.
+// Convert date into Julian day number
 
-// Date is Y/M/D.
-// Gregorian calendar assumed after 14/10/1582.
+// Date is D/M/Y
+// Gregorian calendar assumed after 14/10/1582
 
-// Y is year number (years counted astronomically, so -584 is 585 BC).
-// M is month number (1-12).
-// D is day number (with decimal).
+// Y is year number (years counted astronomically, so -584 is 585 BC)
+// M is month number (1-12)
+// D is day number (with decimal) (.0 is 12 hrs UT)
 
-// JD is Julian day number (with decimal).
-// Algorithm fails for negative Julian day number.
+// JD is Julian day number (with decimal)
+// Algorithm fails for negative Julian day number
 
 void DatetoJulian (int Y, int M, double D, double& JD)
 {
